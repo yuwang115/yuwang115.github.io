@@ -201,6 +201,10 @@ skills:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: Travel Grant, ISMIP7 Pre-AGU Workshop
+    date: '2026-01-01'
+    date_start: '2026-01-01'
+    awarder: ISMIP7
   - title: Travel Grant, ICEMAP Project
     date: '2024-01-01'
     date_start: '2024-01-01'

@@ -74,6 +74,16 @@ export const STOPS = [
       'Honours research on the thermal structure of the Amery Ice Shelf, combining borehole observations with ice-flow simulations.',
   },
   {
+    id: 'san-francisco',
+    place: 'San Francisco, USA',
+    institution: 'AGU Annual Meeting 2026',
+    coords: [-122.4014, 37.784], // Moscone Center
+    zoom: 15,
+    years: 'Dec 2026',
+    category: 'event',
+    summary: 'Presented a poster at the AGU Annual Meeting and attended the ISMIP7 pre-AGU workshop.',
+  },
+  {
     id: 'afops',
     place: 'Shanghai, China',
     label: 'Shanghai (AFoPS)',

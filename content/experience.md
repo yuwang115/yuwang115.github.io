@@ -51,6 +51,8 @@ sections:
     content:
       title: "Professional Service & Development"
       text: |
+        - **ISMIP7 Pre-AGU Workshop**, Dec 2026  
+          San Francisco, USA.
         - **Asian Forum for Polar Sciences (AFoPS) Summer School**, Jul 2026  
           Polar Research Institute of China, China.
         - **Creator & Developer - [3D ICE](/tools/3d-ice/)**, Feb 2026  
@@ -74,6 +76,7 @@ sections:
     content:
       title: "Presentations"
       text: |
+        - **Poster**, American Geophysical Union (AGU) Annual Meeting, San Francisco (Dec 2026)
         - **Invited Seminar**, School of Oceanography, Shanghai Jiao Tong University (Jul 2026)
         - **Oral Presentation**, Asia Early Career Polar Forum 2026, Zhuhai (Jun 2026)
         - **Oral Presentation**, Antarctic Research Centre, Victoria University of Wellington (Feb 2026)
